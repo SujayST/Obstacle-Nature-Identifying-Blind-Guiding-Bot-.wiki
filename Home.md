@@ -1,0 +1,3 @@
+Welcome to the Obstacle-Nature-Identifying-Blind-Guiding-Bot- wiki!
+
+THIS IS BEYOND SCIENCE....
